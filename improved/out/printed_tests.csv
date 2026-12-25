@@ -1,0 +1,12 @@
+task,first,second,t,p,printed_z,printed_p,match
+beer,Conf.+Single,Conf.+Double,0.84704,0.3981,0.85,.40,True
+amzbook,Conf.+Single,Conf.+Double,0.81474,0.41631,0.81,.42,True
+lsat,Conf.+Single,Conf.+Double,0.46695,0.64104,0.42,.68,False
+beer,Conf.+Single,Conf.,-1.17806,0.24034,-1.18,.24,True
+amzbook,Conf.+Single,Conf.,1.23387,0.21885,1.23,.22,True
+lsat,Conf.+Single,Conf.,-0.41749,0.67677,0.427,.64,False
+beer,Conf.+Adaptive,Conf.,-1.02374,0.30726,-1.02,.31,True
+amzbook,Conf.+Adaptive,Conf.,1.07862,0.28218,1.08,.28,True
+lsat,Conf.+Adaptive,Conf.,0.1607,0.87249,0.16,.87,True
+beer,Conf.+Adaptive (Expert),Conf.+Adaptive,1.31097,0.19139,1.31,.19,True
+amzbook,Conf.+Adaptive (Expert),Conf.+Adaptive,-0.7768,0.43826,-0.78,.43,False

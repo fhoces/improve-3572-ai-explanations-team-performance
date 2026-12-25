@@ -1,0 +1,10 @@
+choice	place in the paper	option taken	why	effect of the other option
+C1 sample	page 7, removal of participants; the readme of the data	the authors' filtered file	the readme says the analyses use it	our own filter on the unfiltered file: 17 of 17 points as well
+C2 correct decision	page 7, accuracy of the final decision	the choice equals the true label	only reading	none
+C3 participant	page 7, 93 to 101 participants per condition	an id with two full sets of 50 answers counts as two assignments (4 ids, Beer)	the 566 people printed for beer are the sets, not the 562 ids; each of the four ids sent in the survey twice	one participant per id: 16 of 17 points within 0.002, 13 of 17 within 0.0001
+C4 accuracy of a condition	page 8, Figure 4, average accuracy	mean over assignments	all assignments are complete, so the mean over decisions is the same	none
+C5 plus-minus values	page 7, mu and sigma	standard deviation over assignments, n-1	the paper writes sigma	none at two digits
+C6 names of conditions	page 8, Figure 4; labels of the data file	Single = Explain-Top-1, Double = Explain-Top-2, Adaptive = AI version (LSAT: expert version)	order and number of conditions	a swap fails the match rule
+C7 tests	page 7, Student's T-tests with Bonferroni correction	two-sided, equal variances, printed p taken as uncorrected; correction by the 4, 4 and 3 comparisons with Team (Conf)	the paper does not give the number of comparisons	no comparison is significant even without correction
+C8 interval	page 8, 95% confidence interval	mean plus or minus 1.96 standard errors	method not stated	ends differ from the drawn ones by up to 0.0031 (0.0024 with the axis read exactly)
+C9 reading of the figure	page 8, Figure 4	positions of the vector marks; scale from the axis line and its ticks	the PDF keeps the drawing as vectors	the reading sits half a pixel (0.0006) low throughout; not corrected in the main run, corrected in test/second_check.py: 16 of 17 points then within 0.0001

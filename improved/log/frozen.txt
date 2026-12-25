@@ -1,0 +1,66 @@
+FROZEN BEFORE ANY RESULT OF THIS BUILD.  Clock: Fri Dec 25 12:30:17 PST 2026
+Study 3572, Bansal et al., "Does the Whole Exceed its Parts?", CHI 2021 (arXiv 2006.14779 version 3).
+
+1. MAIN NUMBER
+Figure 4A (page 8): mean decision accuracy of every condition in three data sets, 17 points (Beer 6, Amzbook 6, LSAT 5).
+Reason: the census names Figure 4A as the main output. The figure is stored as vector graphics, so the drawn value of each point can be
+read from the PDF to about four digits. The text (page 7) prints a few of the same values with two digits.
+Finding attached to it: no explanation condition is significantly more accurate than Team (Conf).
+
+2. MATCH RULE
+2a. MAIN: each of the 17 means lies within 0.002 of the drawn point (absolute, on the 0 to 1 scale), and the sign of each difference
+    "explanation condition minus Team (Conf)" is that of the figure when the drawn difference is above 0.002 in size.
+    (The usual band of 4 percent is NOT used: it is about 0.035 and would pass any swap of conditions.)
+2b. FINDING: for each data set, no explanation condition has a higher mean than Team (Conf) with a two-sided Student t-test p below 0.05
+    after Bonferroni correction.
+2c. PRINTED VALUES, reported apart, strict: a value printed with two digits must round (half up) to the printed digits.
+    Beer Human 0.82 (sd 0.09); Beer Conf 0.89 (sd 0.05); Beer Explain-Top-1 0.88 (sd 0.06); gain of Conf over Human 2.2% Amzbook, 20.1% LSAT.
+2d. TESTS, reported apart: the 11 printed pairs of statistic and p (pages 7 and 8); a pair matches when |t| and p both round to the printed digits.
+2e. Secondary: Figure 4B (34 points, split by whether the AI is right), same tolerance 0.002; ends of the 95% intervals of Figure 4A, 0.003.
+LEVEL, decided now: 2a and 2b pass -> the chain runs from raw public decisions and the main output matches (7 proposed). 2a fails -> 5.
+If 2a passes and a value of 2c misses, the miss is stated in the report and the choice of target is put to the project lead as a question.
+
+3. WHAT HAD ALREADY BEEN SEEN (not blind)
+The scoring notes of the census hold results from the same file, by participant id: Beer Human 0.816 (sd 0.092), Conf 0.896 (sd 0.048),
+Top-1 0.885 (sd 0.058); Amzbook Human 0.877, Conf 0.907; LSAT Human 0.582, Conf 0.698; gains 3.4% and 20.0%; t-tests for the 11 pairs
+(Amzbook and LSAT near the printed ones, the four Beer pairs not; two LSAT pairs look swapped).
+So it is KNOWN that under 2c Beer Conf (0.896) does not round to 0.89 and the Amzbook gain is not 2.2%. These two misses are expected.
+NOT seen: the drawn values of the figure, the other ten means against the figure, the intervals, Figure 4B.
+Seen in this build before freezing: labels, counts of ids and rows, that 4 Beer ids hold 100 rows, the ticks of the axes, no accuracy.
+
+4. INPUTS
+Authors' repository github.com/uw-hai/Complementary-Performance, commit 6cebab4ffd2b332ebec5e27e7632e7bf1c36ba5f:
+experiment-data/decision-result-filter.csv and decision-result-prefilter.csv. Paper: arxiv.org/pdf/2006.14779v3.
+
+5. CHOICES
+C1 Sample: the -filter file (readme: "Our analyses are on -filter data points"). Variant: our own filter on the -prefilter file with the
+   paper's rule (page 7): drop an assignment when its median time is under 2 seconds (LSAT: under 3) or, for Beer and Amzbook, when all
+   its choices are the same. Reported beside the main run; expected close, not a condition of 2a.
+C2 Correct = choice equals y, compared as text.
+C3 Participant: 4 Beer ids hold 100 rows, each of the 50 questions twice. They are split into two assignments: first occurrence of a
+   question in file order = first, second = second. Reason: rows/50 is then 93 and 101 in the cells, the two ends of the range the paper
+   states ("93 to 101"); by id the counts would be 92 and 100. Variant: one participant per id.
+C4 Accuracy of a condition = mean over assignments of the share correct (equal to the mean over decisions, all assignments being complete).
+C5 The plus-minus values are the standard deviation over assignments, n-1 (the paper writes mu and sigma).
+C6 Labels: Human = Human; Conf. = Team (Conf); Conf.+Single = Explain-Top-1; Conf.+Double = Explain-Top-2; Conf.+Adaptive = Adaptive, AI for
+   Beer and Amzbook and Adaptive, Expert for LSAT (only expert explanations there); Conf.+Adaptive (Expert) = Adaptive, Expert.
+C7 Tests: two-sided Student t, equal variances, over assignment accuracies. The printed p are compared with the uncorrected p.
+   Bonferroni: p times the number of explanation conditions compared with Team (Conf) in that data set (4, 4, 3); the paper gives no number.
+C8 Interval: mean plus or minus 1.96 standard errors (paper: "95% confidence interval", method not stated).
+C9 Reading the figure: blue marks are panel A, red and green panel B. The horizontal scale runs between the ends of the axis line. Its
+   limits are the pair of hundredths for which every labelled tick, rounded to the figure's whole pixel (axis = 200 pixels), falls where
+   it is drawn. Rows from top to bottom follow the printed labels.
+
+6. TESTS THAT MUST FAIL rule 2a: T1 the -prefilter file without any filter; T2 labels Conf. and Conf.+Single swapped; T3 the AI's
+prediction in place of the person's choice; T4 all conditions of a data set pooled (no effect).
+
+ADDED AFTER THE FIRST RUN (Fri Dec 25 12:33:32 PST 2026). Nothing above was changed and the code of the main run was not changed after its first run.
+- 2a passed (17 of 17) and 2b passed. Beer Conf is 0.8946, not the 0.896 of the scoring notes, because of choice C3 (two assignments for an id
+  with 100 rows), which was fixed above before any accuracy was computed. The expected miss of Beer Conf under 2c did not happen.
+- Diagnostics D1 to D5 (test/diagnostics.py) were written after the first run to explain the misses. They do not enter the result.
+- Forgotten above: T2 can move only 6 of the 17 points, so "fails" there means fewer than 17, not zero.
+
+ADDED AT THE SECOND CHECK (25 December 2026, 12:40). Nothing above was changed.
+- C3: the reason given there is weak. The groups are 88 to 101 (Beer) and 90 to 95 (Amzbook), so "93 to 101" does not describe the file. Better support, found
+  at the second check: 566 people printed for Beer = the number of sets (562 ids), two survey answers for each of the four ids, the drawn points, the printed tests.
+- C9: the scale taken from the axis line reads every mark half a pixel low (0.00065 in panel A). The drawn line of the AI's accuracy (printed 0.84, 0.84, 0.65) shows it.

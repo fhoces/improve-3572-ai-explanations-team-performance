@@ -1,0 +1,51 @@
+kind	check	ours	paper	result
+MAIN 2a	Figure 4A, points within 0.002, largest gap 0.0015	17 of 17	17	passed
+point	beer, Human	0.8157	0.8151	passed
+point	beer, Team (Conf)	0.8946	0.8940	passed
+point	beer, Team (Explain-Top-1)	0.8852	0.8846	passed
+point	beer, Team (Explain-Top-2)	0.8759	0.8753	passed
+point	beer, Team (Adaptive, AI)	0.8869	0.8863	passed
+point	beer, Team (Adaptive, Expert)	0.8974	0.8968	passed
+point	amzbook, Human	0.8769	0.8763	passed
+point	amzbook, Team (Conf)	0.9065	0.9059	passed
+point	amzbook, Team (Explain-Top-1)	0.9180	0.9174	passed
+point	amzbook, Team (Explain-Top-2)	0.9096	0.9089	passed
+point	amzbook, Team (Adaptive, AI)	0.9172	0.9166	passed
+point	amzbook, Team (Adaptive, Expert)	0.9099	0.9092	passed
+point	lsat, Human	0.5815	0.5809	passed
+point	lsat, Team (Conf)	0.6980	0.6974	passed
+point	lsat, Team (Explain-Top-1)	0.6901	0.6886	passed
+point	lsat, Team (Explain-Top-2)	0.6816	0.6809	passed
+point	lsat, Team (Adaptive, Expert)	0.7010	0.7003	passed
+2e	ends of the intervals of Figure 4A, largest gap	0.0031	at most 0.003	FAILED
+MAIN 2b	explanation conditions significantly above Team (Conf)	0 of 11 (smallest corrected p 0.28)	0	passed
+2d	test beer, Conf.+Single against Conf.+Double	0.847, p 0.398	0.85, p .40	passed
+2d	test amzbook, Conf.+Single against Conf.+Double	0.815, p 0.416	0.81, p .42	passed
+2d	test lsat, Conf.+Single against Conf.+Double	0.467, p 0.641	0.42, p .68	FAILED
+2d	test beer, Conf.+Single against Conf.	-1.178, p 0.240	-1.18, p .24	passed
+2d	test amzbook, Conf.+Single against Conf.	1.234, p 0.219	1.23, p .22	passed
+2d	test lsat, Conf.+Single against Conf.	-0.417, p 0.677	0.427, p .64	FAILED
+2d	test beer, Conf.+Adaptive against Conf.	-1.024, p 0.307	-1.02, p .31	passed
+2d	test amzbook, Conf.+Adaptive against Conf.	1.079, p 0.282	1.08, p .28	passed
+2d	test lsat, Conf.+Adaptive against Conf.	0.161, p 0.872	0.16, p .87	passed
+2d	test beer, Conf.+Adaptive (Expert) against Conf.+Adaptive	1.311, p 0.191	1.31, p .19	passed
+2d	test amzbook, Conf.+Adaptive (Expert) against Conf.+Adaptive	-0.777, p 0.438	-0.78, p .43	FAILED
+2c	Beer Team (Conf), mean	0.8946	0.89	passed
+2c	Beer Team (Conf), sd	0.0492	0.05	passed
+2c	Beer Human, mean	0.8157	0.82	passed
+2c	Beer Human, sd	0.0916	0.09	passed
+2c	Beer Explain-Top-1, mean	0.8852	0.88	FAILED
+2c	Beer Explain-Top-1, sd	0.0580	0.06	passed
+2c	gain of Team (Conf) over Human, amzbook, percent	3.38 (from the drawn points 3.38)	2.2	FAILED
+2c	gain of Team (Conf) over Human, lsat, percent	20.04 (from the drawn points 20.06)	20.1	FAILED
+2e	Figure 4B, points within 0.002, largest gap 0.0057	33 of 34	34	FAILED
+AI alone	beer, accuracy of the AI on the items (pages 5 and 6)	0.84	0.84	passed
+AI alone	amzbook, accuracy of the AI on the items (pages 5 and 6)	0.84	0.84	passed
+AI alone	lsat, accuracy of the AI on the items (pages 5 and 6)	0.65	0.65	passed
+variant	our own filter on the unfiltered file (66 assignments dropped of 1693; authors dropped 68)	17 of 17 points	17	passed
+variant	one participant per id	16 of 17 points	17	FAILED
+must fail	T1 no filter	5 of 17 points	below 17	passed
+must fail	T2 Team (Conf) and Explain-Top-1 swapped	11 of 17 points	below 17	passed
+must fail	T3 choice of the AI in place of the person	0 of 17 points	below 17	passed
+must fail	T4 no difference between conditions	2 of 17 points	below 17	passed
+scale limits read from the axes: A beer 0.74 to 1.00; A amzbook 0.74 to 1.00; A lsat 0.50 to 0.76; B beer 0.40 to 1.00; B amzbook 0.40 to 1.00; B lsat 0.30 to 0.90

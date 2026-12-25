@@ -1,0 +1,12 @@
+task,condition,difference,t,p,p_bonferroni
+beer,Conf.+Single,-0.0094,-1.17806,0.24034,0.96135
+beer,Conf.+Double,-0.01871,-1.81562,0.07106,0.28423
+beer,Conf.+Adaptive,-0.00768,-1.02374,0.30726,1.0
+beer,Conf.+Adaptive (Expert),0.0028,0.35979,0.7194,1.0
+amzbook,Conf.+Single,0.0115,1.23387,0.21885,0.8754
+amzbook,Conf.+Double,0.00303,0.27001,0.78747,1.0
+amzbook,Conf.+Adaptive,0.01068,1.07862,0.28218,1.0
+amzbook,Conf.+Adaptive (Expert),0.00337,0.34586,0.72984,1.0
+lsat,Conf.+Single,-0.00794,-0.41749,0.67677,1.0
+lsat,Conf.+Double,-0.01649,-0.87305,0.38367,1.0
+lsat,Conf.+Adaptive,0.00295,0.1607,0.87249,1.0

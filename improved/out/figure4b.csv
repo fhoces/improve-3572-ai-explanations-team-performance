@@ -1,0 +1,35 @@
+task,condition,ai_right,correct,drawn,gap
+beer,Human,False,0.86694,0.86544,0.0015
+beer,Conf.,False,0.73387,0.73236,0.00151
+beer,Conf.+Single,False,0.67898,0.67747,0.0015
+beer,Conf.+Double,False,0.72581,0.7243,0.0015
+beer,Conf.+Adaptive,False,0.73852,0.73702,0.0015
+beer,Conf.+Adaptive (Expert),False,0.78465,0.78315,0.0015
+beer,Human,True,0.80594,0.80444,0.0015
+beer,Conf.,True,0.92524,0.92375,0.00149
+beer,Conf.+Single,True,0.92451,0.92302,0.0015
+beer,Conf.+Double,True,0.90451,0.90301,0.0015
+beer,Conf.+Adaptive,True,0.91521,0.91371,0.0015
+beer,Conf.+Adaptive (Expert),True,0.91891,0.91741,0.0015
+amzbook,Human,False,0.80907,0.80757,0.0015
+amzbook,Conf.,False,0.65217,0.65067,0.0015
+amzbook,Conf.+Single,False,0.6978,0.69631,0.0015
+amzbook,Conf.+Double,False,0.72222,0.72072,0.00151
+amzbook,Conf.+Adaptive,False,0.72581,0.7243,0.0015
+amzbook,Conf.+Adaptive (Expert),False,0.70395,0.70245,0.0015
+amzbook,Human,True,0.88985,0.88835,0.0015
+amzbook,Conf.,True,0.95497,0.95347,0.0015
+amzbook,Conf.+Single,True,0.95997,0.95847,0.00149
+amzbook,Conf.+Double,True,0.94524,0.94374,0.00149
+amzbook,Conf.+Adaptive,True,0.95366,0.95217,0.00149
+amzbook,Conf.+Adaptive (Expert),True,0.94912,0.94763,0.00149
+lsat,Human,False,0.58429,0.58278,0.0015
+lsat,Conf.,False,0.47339,0.47188,0.00151
+lsat,Conf.+Single,False,0.42433,0.41865,0.00567
+lsat,Conf.+Double,False,0.4258,0.42429,0.00151
+lsat,Conf.+Adaptive,False,0.44696,0.44546,0.0015
+lsat,Human,True,0.58,0.57849,0.00151
+lsat,Conf.,True,0.819,0.8175,0.0015
+lsat,Conf.+Single,True,0.83321,0.83259,0.00061
+lsat,Conf.+Double,True,0.81927,0.81777,0.00149
+lsat,Conf.+Adaptive,True,0.83778,0.83628,0.0015

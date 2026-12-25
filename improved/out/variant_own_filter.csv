@@ -1,0 +1,18 @@
+task,condition,mean,std,size
+beer,Human,0.8157,0.0916,93.0
+beer,Conf.,0.89447,0.04894,94.0
+beer,Conf.+Single,0.88523,0.05797,88.0
+beer,Conf.+Double,0.87591,0.08635,93.0
+beer,Conf.+Adaptive,0.88694,0.05427,98.0
+beer,Conf.+Adaptive (Expert),0.89743,0.05842,101.0
+amzbook,Human,0.87692,0.12393,91.0
+amzbook,Conf.,0.90652,0.06948,92.0
+amzbook,Conf.+Single,0.91802,0.05578,91.0
+amzbook,Conf.+Double,0.90956,0.08174,90.0
+amzbook,Conf.+Adaptive,0.9172,0.06518,93.0
+amzbook,Conf.+Adaptive (Expert),0.90989,0.06384,95.0
+lsat,Human,0.5815,0.16585,100.0
+lsat,Conf.,0.69804,0.13982,102.0
+lsat,Conf.+Single,0.68922,0.13062,102.0
+lsat,Conf.+Double,0.68155,0.13042,103.0
+lsat,Conf.+Adaptive,0.70099,0.12103,101.0

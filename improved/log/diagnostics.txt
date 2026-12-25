@@ -1,0 +1,65 @@
+D1 Figure 4A: gap ours minus drawn; half a pixel of the axis is 0.00065
+       task                condition   size     gap     glo     ghi
+0      beer                    Human   93.0  0.0006  0.0020  0.0027
+1      beer                    Conf.   93.0  0.0006 -0.0001  0.0005
+2      beer             Conf.+Single   88.0  0.0006  0.0001  0.0012
+3      beer             Conf.+Double   93.0  0.0006  0.0010  0.0014
+4      beer           Conf.+Adaptive   98.0  0.0006  0.0005  0.0010
+5      beer  Conf.+Adaptive (Expert)  101.0  0.0006  0.0015  0.0017
+6   amzbook                    Human   91.0  0.0006  0.0005  0.0024
+7   amzbook                    Conf.   92.0  0.0006  0.0006  0.0005
+8   amzbook             Conf.+Single   91.0  0.0006  0.0021  0.0013
+9   amzbook             Conf.+Double   90.0  0.0006  0.0015  0.0031
+10  amzbook           Conf.+Adaptive   93.0  0.0006  0.0020  0.0012
+11  amzbook  Conf.+Adaptive (Expert)   95.0  0.0006  0.0006  0.0004
+12     lsat                    Human  100.0  0.0006 -0.0004  0.0006
+13     lsat                    Conf.  102.0  0.0006  0.0005  0.0013
+14     lsat             Conf.+Single  101.0  0.0015  0.0010  0.0030
+15     lsat             Conf.+Double  103.0  0.0006 -0.0008  0.0030
+16     lsat           Conf.+Adaptive  101.0  0.0006 -0.0017  0.0010
+D2 Figure 4B: gaps; half a pixel is 0.0015
+       task                condition  ai_right     gap
+0      beer                    Human     False  0.0015
+1      beer                    Conf.     False  0.0015
+2      beer             Conf.+Single     False  0.0015
+3      beer             Conf.+Double     False  0.0015
+4      beer           Conf.+Adaptive     False  0.0015
+5      beer  Conf.+Adaptive (Expert)     False  0.0015
+6      beer                    Human      True  0.0015
+7      beer                    Conf.      True  0.0015
+8      beer             Conf.+Single      True  0.0015
+9      beer             Conf.+Double      True  0.0015
+10     beer           Conf.+Adaptive      True  0.0015
+11     beer  Conf.+Adaptive (Expert)      True  0.0015
+12  amzbook                    Human     False  0.0015
+13  amzbook                    Conf.     False  0.0015
+14  amzbook             Conf.+Single     False  0.0015
+15  amzbook             Conf.+Double     False  0.0015
+16  amzbook           Conf.+Adaptive     False  0.0015
+17  amzbook  Conf.+Adaptive (Expert)     False  0.0015
+18  amzbook                    Human      True  0.0015
+19  amzbook                    Conf.      True  0.0015
+20  amzbook             Conf.+Single      True  0.0015
+21  amzbook             Conf.+Double      True  0.0015
+22  amzbook           Conf.+Adaptive      True  0.0015
+23  amzbook  Conf.+Adaptive (Expert)      True  0.0015
+24     lsat                    Human     False  0.0015
+25     lsat                    Conf.     False  0.0015
+26     lsat             Conf.+Single     False  0.0057
+27     lsat             Conf.+Double     False  0.0015
+28     lsat           Conf.+Adaptive     False  0.0015
+29     lsat                    Human      True  0.0015
+30     lsat                    Conf.      True  0.0015
+31     lsat             Conf.+Single      True  0.0006
+32     lsat             Conf.+Double      True  0.0015
+33     lsat           Conf.+Adaptive      True  0.0015
+D3 dropped by the authors and not by the stated rule
+   task     condition  rows   med  n   kept   rule
+0  lsat  Conf.+Single    20  3.37  4  False  False
+1  beer         Conf.    50  2.00  2  False  False
+kept by the authors although the rule drops them: 0
+D4 LSAT Explain-Top-1, workers 101 accuracy AI right, wrong [0.8332 0.4243]
+mean without one worker, range 0.687 0.695 drawn (shifted by half a pixel) 0.68922
+D5 LSAT Explain-Top-1 with that participant kept: n 102 mean 0.68922 gap to the drawn point 0.00065 gaps of Figure 4B, AI wrong and right: 0.00152 0.00150
+   test Conf.+Single Conf.+Double t 0.420 p 0.675
+   test Conf.+Single Conf. t -0.466 p 0.642
