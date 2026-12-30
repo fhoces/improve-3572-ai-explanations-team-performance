@@ -5,8 +5,8 @@
 | Study | Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance |
 | Authors | Gagan Bansal, Tongshuang Wu, Joyce Zhou, Raymond Fok, Besmira Nushi, Ece Kamar, Marco Tulio Ribeiro and Daniel S. Weld, 2021 |
 | Version used | arXiv 2006.14779, version 3 (January 2021), https://arxiv.org/pdf/2006.14779v3. Page numbers are those of this PDF |
-| Census score before | 4 of 7: code not published; the decisions of the participants and the survey answers are public |
-| Census score after | 7 of 7: code written by the census project runs from the public decisions and gives Figure 4A; mark "our code" |
+| Census score before | 3 of 6: code not published; the decisions of the participants and the survey answers are public |
+| Census score after | 6 of 6: code written by the census project runs from the public decisions and gives Figure 4A; mark "our code" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6 (search, code, checks, report, and a second check by a separate agent), under the census project's improvement protocol |
 | Cost | 2.86 dollars at API list prices: 1.39 for the searches, the code and its checks and 1.47 for the second check and this repository |
